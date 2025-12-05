@@ -5,8 +5,8 @@ public class StandardDeviation{
 
 public static void main(String... args){
 
-int [] set = {0,2,-3,4,5};
-System.out.println(Arrays.toString(arrayModifier(set)));
+int [] set = {4,36,10,19,112,17};
+System.out.println(Arrays.toString(largestAndSmallest(set)));
 
 
 }
@@ -147,7 +147,7 @@ System.out.println(Arrays.toString(arrayModifier(set)));
 	}
 
 
-//Random Task
+//Random Task One
 
 
 
@@ -172,6 +172,84 @@ System.out.println(Arrays.toString(arrayModifier(set)));
 		return newArray;
 
 	}
+
+
+
+// Task Two(A) Arrays 
+
+
+
+	public static int[] largestAndSmallest(int[] arr){
+
+		int[] output = new int[2];
+
+		int largest = arr[0];
+		int smallest = arr[0];
+		int largestIndex = 0;
+		int smallestIndex = 0;
+
+		for(int count = 0; count < arr.length; count++){
+
+			if(arr[count] >= largest){
+			
+				largest = arr[count];
+				largestIndex = count;
+			}
+
+			if(arr[count] <= smallest){
+
+				smallest = arr[count];
+				smallestIndex = count;
+			}
+
+		}
+
+		output[0] = largestIndex;
+		output[1] = smallestIndex;
+
+		return output;
+
+
+	}
+
+
+
+//Task Two(B)
+
+
+	public static int sumOfLargestAndSmallest(int[] arr){
+
+		int largest = arr[0];
+		int smallest = arr[0];
+		int difference = 0;
+
+		for(int count = 0; count < arr.length; count++){
+
+			if(arr[count] >= largest){
+			
+				largest = arr[count];
+
+			}
+
+			if(arr[count] <= smallest){
+
+				smallest = arr[count];
+
+			}
+
+		}
+
+
+		difference = largest - smallest;
+
+		return difference;
+
+
+	}
+
+
+
+
 
 
 

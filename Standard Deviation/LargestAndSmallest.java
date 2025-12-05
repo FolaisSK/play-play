@@ -17,14 +17,14 @@ public class LargestAndSmallest{
 
 	for(int count = 0; count < input.length; count++){
 
-		if(input[count] > largest){
+		if(input[count] >= largest){
 
 			largest = input[count];
 			largestIndex = count;
 
 		}
 
-		if(input[count] < smallest){
+		if(input[count] <= smallest){
 
 			smallest = input[count];
 			smallestIndex = count;
