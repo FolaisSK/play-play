@@ -5,8 +5,8 @@ public class StandardDeviation{
 
 public static void main(String... args){
 
-int [] set = {4,36,10,19,112,17};
-System.out.println(Arrays.toString(largestAndSmallest(set)));
+int [] set = {5,6,12,-7};
+System.out.println(Arrays.toString(sumToTarget(set, 5)));
 
 
 }
@@ -243,6 +243,38 @@ System.out.println(Arrays.toString(largestAndSmallest(set)));
 		difference = largest - smallest;
 
 		return difference;
+
+
+	}
+
+
+
+
+// Task Three
+
+
+	public static int[] sumToTarget(int[] arr, int number){
+
+		int target = number;
+
+		int[] newArray = new int[2];
+
+		for(int count = 0; count < arr.length; count++){
+
+			for(int index = 0; index < arr.length; index++){
+
+				if(target == arr[count] + arr[index]){
+
+					newArray[0] = count;
+					newArray[1] = index;
+ 
+				}
+
+			}
+
+		}
+
+		return newArray;
 
 
 	}
