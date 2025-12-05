@@ -267,12 +267,15 @@ System.out.println(Arrays.toString(sumToTarget(set, 5)));
 
 					newArray[0] = count;
 					newArray[1] = index;
- 
+ 				break;
+
 				}
+
 
 			}
 
 		}
+
 
 		return newArray;
 
